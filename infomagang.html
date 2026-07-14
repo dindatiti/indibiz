@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indibiz Internship</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="image/logotelkom-removebg-preview.png" alt="Telkom Indonesia" class="nav-logo-img">
+            </div>
+            
+            <!-- Tombol Burger -->
+            <button class="menu-toggle" aria-label="Toggle navigation" onclick="toggleMenu()">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <!-- Overlay Menu -->
+            <nav class="nav-overlay" id="navOverlay">
+                <div class="overlay-content">
+                    <a href="index.html" class="active" onclick="toggleMenu()">BERANDA</a>
+                    <a href="produk.html" onclick="toggleMenu()">PRODUK</a>
+                    <a href="informasi-magang.html" onclick="toggleMenu()">INFORMASI MAGANG</a>
+                    <a href="berita.html" onclick="toggleMenu()">BERITA</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+                <span class="badge-program">REGISTRASI PROGRAM</span>
+                <h1 class="hero-title">Ciptakan Peluang, <br><span class="text-danger">Wujudkan Karier Digital Bersama Indibiz</span></h1>
+                <p class="hero-desc">
+                    Bergabunglah bersama Indibiz untuk mendapatkan pengalaman belajar langsung di lingkungan industri digital. Program ini memberikan kesempatan untuk mengembangkan kompetensi manajemen proyek bisnis digital serta berkontribusi dalam mendukung transformasi digital UMKM Indonesia.
+                </p>
+                <a href="berita.html" class="btn-daftar">Pelajari Lebih Lanjut</a>
+            </div>
+
+            <div class="hero-image-container" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                <div class="image-wrapper">
+                    <img src="image/indibiz.jpeg" alt="Mentorship Indibiz" class="main-hero-img">
+                    
+                    <div class="floating-card" data-aos="zoom-in" data-aos-delay="600">
+                        <div class="avatar-orange">
+                            <img src="image/kelompok1.jpeg" alt="Icon Komunitas" class="avatar-img">
+                        </div>
+                        <p class="floating-text">Pendampingan langsung oleh Mentor Profesional & Praktisi Digital</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="container text-center">
+            <h2 class="section-title" data-aos="fade-up">Tentang Program Magang</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                Bergabung bersama Indibiz by Telkom Indonesia mempercepat pengalaman kerja nyata di industri digital. Kembangkan kompetensi, dapatkan ilmu profesional, dan berkontribusi dalam transformasi digital UMKM Indonesia.
+            </p>
+
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <span class="card-badge">HANDS-ON EXPERIENCE</span>
+                    <p class="card-text">Terlibat langsung dalam pelaksanaan aktivitas dan proyek yang mendukung pengembangan dan inovasi produk keutamaan bisnis pelanggan.</p>
+                </div>
+
+                <div class="feature-card highlighted" data-aos="fade-up" data-aos-delay="400">
+                    <span class="card-badge">PROFESSIONAL MENTORSHIP</span>
+                    <p class="card-text">Bekerja sedekat mungkin dengan mentor berwawasan serta berkolaborasi untuk mengoptimalkan potensi proses bisnis di lingkungan Telkom.</p>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="600">
+                    <span class="card-badge">DIGITAL BUSINESS INSIGHT</span>
+                    <p class="card-text">Memahami secara mendalam tentang landasan produk, perancangannya dalam membantu kebutuhan digital bagi berbagai sektor usaha.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="tracks-section">
+        <div class="container">
+            <h2 class="section-title text-left" data-aos="fade-up">Bidang Pengembangan Magang</h2>
+            <p class="section-subtitle text-left" data-aos="fade-up" data-aos-delay="100">
+                Kembangkan kompetensi melalui berbagai bidang yang mendukung akselerasi digital dan ekosistem bisnis.
+            </p>
+
+            <div class="tracks-grid">
+                <div class="track-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="track-img-wrapper">
+                        <img src="image/fto1.jpeg" alt="Digital Business Solutions" class="track-img">
+                    </div>
+                    <div class="track-content">
+                        <span class="track-badge">DIGITAL BUSINESS SOLUTIONS</span>
+                        <p class="track-text">Mempelajari solusi digital yang membantu meningkatkan operasional dan produktivitas bisnis pelanggan.</p>
+                    </div>
+                </div>
+
+                <div class="track-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="track-img-wrapper">
+                        <img src="image/fto2.jpeg" alt="Customer Experience" class="track-img">
+                    </div>
+                    <div class="track-content">
+                        <span class="track-badge">CUSTOMER EXPERIENCE</span>
+                        <p class="track-text">Memberikan pengalaman layanan terbaik yang berfokus penuh pada kebutuhan pelanggan.</p>
+                    </div>
+                </div>
+
+                <div class="track-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="track-img-wrapper">
+                        <img src="image/fto3.jpeg" alt="Digital Business Insight" class="track-img">
+                    </div>
+                    <div class="track-content">
+                        <span class="track-badge">DIGITAL BUSINESS INSIGHT</span>
+                        <p class="track-text">Mengolah dan menganalisis data untuk menghasilkan insight yang mendukung pertumbuhan ekosistem bisnis.</p>
+                    </div>
+                </div>
+
+                <div class="track-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="track-img-wrapper">
+                        <img src="image/fto4.jpeg" alt="Digital Marketing" class="track-img">
+                    </div>
+                    <div class="track-content">
+                        <span class="track-badge">DIGITAL MARKETING</span>
+                        <p class="track-text">Mendukung strategi pemasaran digital melalui konten, campaign, dan media digital.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="journey-section">
+        <div class="container text-center">
+            <span class="badge-program" data-aos="fade-up">INTERNSHIP TIMELINE</span>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">PERJALANAN MAGANG DI <span class="text-danger">INDIBIZ</span></h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">
+                Empat tahapan yang dirancang membantu mempersiapkan masa depan karier di lingkungan profesional.
+            </p>
+
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+
+                <!-- Ganti nama file gambar (orientation.jpg, dll) sesuai kebutuhan proyekmu -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="timeline-photo-wrapper">
+                        <img src="image/icon1.jpeg" alt="Orientation Stage" class="timeline-photo">
+                    </div>
+                    <h3 class="timeline-step">Orientation</h3>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="timeline-photo-wrapper">
+                        <img src="image/icon2.jpeg" alt="Learning Stage" class="timeline-photo">
+                    </div>
+                    <h3 class="timeline-step">Learning</h3>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="500">
+                    <div class="timeline-photo-wrapper">
+                        <img src="image/icon3.jpeg" alt="Project Stage" class="timeline-photo">
+                    </div>
+                    <h3 class="timeline-step">Project</h3>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="600">
+                    <div class="timeline-photo-wrapper">
+                        <img src="image/icon4.jpeg" alt="Evaluation Stage" class="timeline-photo">
+                    </div>
+                    <h3 class="timeline-step">Evaluation</h3>
+                </div>
+            </div>
+
+            <div class="timeline-footer" data-aos="zoom-in" data-aos-delay="700">
+                <div class="footer-badge-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                </div>
+                <p class="footer-quote-text">Bersama Indibiz, wujudkan potensi terbaikmu menjadi bagian dari talenta digital yang siap membawa perubahan.</p>
+            </div>
+        </div>
+    </section>
+
+<!-- ================= GALLERY SECTION ================= -->
+    <section class="gallery-section">
+        <div class="container">
+            <!-- Header Galeri -->
+            <div class="gallery-header">
+                <h2 class="gallery-main-title">Galerry</h2>
+                <!-- Tambahkan ID pada tombol untuk trigger JavaScript -->
+                <button id="toggleGalleryBtn" class="btn-see-all">Lihat Semua &rarr;</button>
+            </div>
+
+            <!-- Grid Layout Utama -->
+            <div class="gallery-custom-grid" id="galleryGrid">
+                <!-- Kolom Kiri: 1 Foto Vertikal Panjang -->
+                <div class="gallery-col-left">
+                    <div class="gallery-item tall-item" data-aos="fade-up" data-aos-delay="200">
+                        <img src="image/galerry.jpeg" alt="Aktivitas Magang Indibiz" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <span class="gallery-tag">Indibiz Activity</span>
+                                <h4 class="gallery-item-title">Sesi Presentasi Tim</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kolom Kanan: Grid 2x2 Berisi 4 Foto Awal -->
+                <div class="gallery-col-right">
+                    <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                        <img src="image/galerry.jpeg" alt="Aktivitas Magang Indibiz" class="gallery-img">
+                        <div class="gallery-overlay"><div class="gallery-info"><span class="gallery-tag">Meeting</span><h4 class="gallery-item-title">Diskusi Projek</h4></div></div>
+                    </div>
+                    <div class="gallery-item" data-aos="fade-up" data-aos-delay="400">
+                        <img src="image/galerry.jpeg" alt="Aktivitas Magang Indibiz" class="gallery-img">
+                        <div class="gallery-overlay"><div class="gallery-info"><span class="gallery-tag">Collaboration</span><h4 class="gallery-item-title">Kerja Kelompok</h4></div></div>
+                    </div>
+                    <div class="gallery-item" data-aos="fade-up" data-aos-delay="500">
+                        <img src="image/galerry.jpeg" alt="Aktivitas Magang Indibiz" class="gallery-img">
+                        <div class="gallery-overlay"><div class="gallery-info"><span class="gallery-tag">Workspace</span><h4 class="gallery-item-title">Ruang Meeting</h4></div></div>
+                    </div>
+                    <div class="gallery-item" data-aos="fade-up" data-aos-delay="600">
+                        <img src="image/galerry.jpeg" alt="Aktivitas Magang Indibiz" class="gallery-img">
+                        <div class="gallery-overlay"><div class="gallery-info"><span class="gallery-tag">Mentorship</span><h4 class="gallery-item-title">Evaluasi Mentor</h4></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FOTO TAMBAHAN (Akan muncul secara keren saat tombol diklik) -->
+            <div class="gallery-hidden-wrapper" id="hiddenGallery">
+                <div class="gallery-additional-grid">
+                    <div class="gallery-item extra-item">
+                        <img src="image/galerry.jpeg" alt="Aktivitas Magang" class="gallery-img">
+                        <div class="gallery-overlay"><div class="gallery-info"><span class="gallery-tag">Event</span><h4 class="gallery-item-title">Syukuran & Awarding</h4></div></div>
+                    </div>
+                    <div class="gallery-item extra-item">
+                        <img src="image/galerry.jpeg" alt="Aktivitas Magang" class="gallery-img">
+                        <div class="gallery-overlay"><div class="gallery-info"><span class="gallery-tag">Gathering</span><h4 class="gallery-item-title">Ice Breaking Seru</h4></div></div>
+                    </div>
+                    <div class="gallery-item extra-item">
+                        <img src="image/galerry.jpeg" alt="Aktivitas Magang" class="gallery-img">
+                        <div class="gallery-overlay"><div class="gallery-info"><span class="gallery-tag">Workshop</span><h4 class="gallery-item-title">Pelatihan Teknis</h4></div></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 120,
+        });
+    </script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indibiz PT Telkom Indonesia Cabang Banyuwangi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="home-page"> 
+
+    <!-- Header Burger Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="image/logotelkom-removebg-preview.png" alt="Telkom Indonesia" class="nav-logo-img">
+            </div>
+            
+            <!-- Tombol Burger -->
+            <button class="menu-toggle" aria-label="Toggle navigation" onclick="toggleMenu()">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <!-- Overlay Menu -->
+            <nav class="nav-overlay" id="navOverlay">
+                <div class="overlay-content">
+                    <a href="index.html" class="active" onclick="toggleMenu()">BERANDA</a>
+                    <a href="produk.html" onclick="toggleMenu()">PRODUK</a>
+                    <a href="infomagang.html" onclick="toggleMenu()">INFORMASI MAGANG</a>
+                    <a href="berita.html" onclick="toggleMenu()">BERITA</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-wrapper">
+        
+        <!-- Hero Slider Section -->
+        <section class="hero-image-section">
+            <div class="container">
+                <div class="slider-container">
+                    <div class="slider-wrapper" id="sliderWrapper">
+                        <!-- Slide 1 -->
+                        <div class="slide">
+                            <img src="image/depan.jpeg" alt="Indibiz Kiosk Kantor Telkom Banyuwangi 1">
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="slide">
+                            <img src="image/grapari.jpeg" alt="Indibiz Kiosk Kantor Telkom Banyuwangi 2">
+                        </div>
+                        <!-- Slide 3 -->3
+                        <div class="slide">
+                            <img src="image/dalam.jpeg" alt="Indibiz Kiosk Kantor Telkom Banyuwangi 3">
+                        </div>
+                    </div>
+                    
+                    <!-- Tombol Navigasi Slider -->
+                    <button class="slider-btn prev-btn" onclick="moveSlide(-1)" aria-label="Previous slide">&#10094;</button>
+                    <button class="slider-btn next-btn" onclick="moveSlide(1)" aria-label="Next slide">&#10095;</button>
+                    
+                    <!-- Indikator Dots -->
+                    <div class="slider-dots" id="sliderDots">
+                        <span class="dot active" onclick="currentSlide(0)"></span>
+                        <span class="dot" onclick="currentSlide(1)"></span>
+                        <span class="dot" onclick="currentSlide(2)"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hero Profile Section -->
+        <section class="hero-profile-section">
+            <div class="container">
+                <div class="profile-card telkom-gradient">
+                    <div class="profile-logo-wrapper">
+                        <div class="profile-logo">
+                            <span class="logo-red">Telkom</span><br><span class="logo-black">Indonesia</span>
+                        </div>
+                    </div>
+                    <div class="profile-content">
+                        <h1>Indibiz PT Telkom Indonesia Cabang Banyuwangi – Solusi Digital untuk Bisnis Anda</h1>
+                        <p>Layanan digital dari PT Telkom Indonesia Cabang Banyuwangi yang menghadirkan internet fiber optik cepat dan stabil, serta berbagai solusi digital untuk mendukung pertumbuhan usaha, industri, pendidikan, dan layanan publik.</p>
+                        <a href="https://indibiz.co.id/tentang-indibiz" class="btn-primary">Pelajari Selengkapnya</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Intro Text Section -->
+        <section class="intro-section">
+            <div class="container text-center">
+                <h2>Mulai Digitalisasi Bisnis Bersama Indibiz</h2>
+                <div class="divider"></div>
+                <p>Ingin bisnis lebih maju? Kunci nya koneksi internet andal.<br>Segera daftar Indibiz Banyuwangi dan rasakan keunggulan layanan internet internet bisnis dari Telkom.</p>
+            </div>
+        </section>
+
+        <!-- Features Grid Section -->
+        <section class="features-section">
+            <div class="container">
+                <div class="features-grid">
+                    <!-- Card 1 -->
+                    <div class="feature-card">
+                        <div class="card-accent-line"></div>
+                        <h3>Jaringan Fiber Optic Terluas Se-Indonesia</h3>
+                        <p>Indibiz menyediakan jaringan internet cepat dan stabil yang menjangkau seluruh wilayah Indonesia.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="feature-card">
+                        <div class="card-accent-line"></div>
+                        <h3>Bundling Produk Digital Terbaik & Termurah</h3>
+                        <p>Nikmati bundling produk digital Indibiz dengan harga hemat, fitur lengkap & layanan berkualitas.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="feature-card">
+                        <div class="card-accent-line"></div>
+                        <h3>Kelola Layanan dan Tagihan dengan Mudah</h3>
+                        <p>Indibiz memudahkan Anda mengelola layanan dan tagihan bisnis secara praktis, cepat & transparan.</p>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="feature-card">
+                        <div class="card-accent-line"></div>
+                        <h3>Dukungan Berkelanjutan untuk Bisnis Anda</h3>
+                        <p>Dapatkan dukungan teknis dan layanan bantuan dari Indibiz agar bisnis Anda terus berkembang.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Partnership Section -->
+        <section class="partnership-section">
+            <div class="container text-center">
+                <h2>PERUSAHAAN YANG BEKERJA SAMA DENGAN<br>PT .TELKOM CABANG BANYUWANGI</h2>
+                <div class="divider"></div>
+                <div class="partner-logos">
+                    <div class="partner-logo-box"><img src="image/padiumk.png" alt="Partner 1"></div>
+                    <div class="partner-logo-box"><img src="image/BIGBOX.png" alt="Partner 2"></div>
+                    <div class="partner-logo-box"><img src="image/pijar.webp" alt="Partner 3"></div>
+                    <div class="partner-logo-box"><img src="image/oca.png" alt="Partner 4"></div>
+                    <div class="partner-logo-box"><img src="image/netmonk.webp" alt="Partner 5"></div>
+                    <div class="partner-logo-box"><img src="image/agree.jpg" alt="Partner 6"></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <p>Ekosistem solusi digital terlengkap<br>untuk membantu UKM dan Korporasi di Indonesia bertransformasi di era ekonomi digital.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Produk Populer</h4>
+                <ul>
+                    <li><a href="#">Internet Bisnis</a></li>
+                    <li><a href="#">WiFi Managed Service</a></li>
+                    <li><a href="#">Cloud Computing</a></li>
+                    <li><a href="#">Digital Ads Management</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Layanan Lainnya</h4>
+                <ul>
+                    <li><a href="#">Informasi Magang</a></li>
+                    <li><a href="#">Portal Berita</a></li>
+                    <li><a href="#">FAQ Bisnis</a></li>
+                    <li><a href="#">Kontak Kami</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Legalitas</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-logo-area">
+                <div class="footer-round-logo">
+                    <img src="image/logotelkom.jpeg" alt="Telkom Indonesia" class="footer-round-logo-img">
+                </div>
+                
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script Fungsionalitas Burger Menu & Slider -->
+    <script>
+        // Burger Menu
+        function toggleMenu() {
+            const overlay = document.getElementById('navOverlay');
+            const burger = document.querySelector('.menu-toggle');
+            overlay.classList.toggle('open');
+            burger.classList.toggle('active');
+            document.body.classList.toggle('no-scroll');
+        }
+
+        // Hero Slider
+        let currentIdx = 0;
+        const slides = document.querySelectorAll('.slide');
+        const wrapper = document.getElementById('sliderWrapper');
+        const dots = document.querySelectorAll('.dot');
+        const totalSlides = slides.length;
+
+        function updateSlider() {
+            wrapper.style.transform = `translateX(-${currentIdx * 100}%)`;
+            dots.forEach((dot, idx) => {
+                dot.classList.toggle('active', idx === currentIdx);
+            });
+        }
+
+        function moveSlide(direction) {
+            currentIdx = (currentIdx + direction + totalSlides) % totalSlides;
+            updateSlider();
+        }
+
+        function currentSlide(index) {
+            currentIdx = index;
+            updateSlider();
+        }
+
+        // Auto slide setiap 5 detik
+        let autoSlide = setInterval(() => moveSlide(1), 5000);
+
+        // Reset timer auto slide saat user berinteraksi secara manual
+        const sliderContainer = document.querySelector('.slider-container');
+        sliderContainer.addEventListener('mouseenter', () => clearInterval(autoSlide));
+        sliderContainer.addEventListener('mouseleave', () => {
+            autoSlide = setInterval(() => moveSlide(1), 5000);
+        });
+    </script>
+</body>
+</html>

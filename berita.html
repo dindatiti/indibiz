@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indibiz Banyuwangi - Berita & Informasi</title>
+    <!-- Hubungkan ke file CSS external -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome untuk Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ==========================================
+       HEADER BURGER NAVBAR
+       ========================================== -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="image/logotelkom-removebg-preview.png" alt="Telkom Indonesia" class="nav-logo-img">
+            </div>
+            
+            <!-- Tombol Burger -->
+            <button class="menu-toggle" aria-label="Toggle navigation" onclick="toggleMenu()">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <!-- Overlay Menu -->
+            <nav class="nav-overlay" id="navOverlay">
+                <div class="overlay-content">
+                    <a href="index.html" class="active" onclick="toggleMenu()">BERANDA</a>
+                    <a href="produk.html" onclick="toggleMenu()">PRODUK</a>
+                    <a href="informasi-magang.html" onclick="toggleMenu()">INFORMASI MAGANG</a>
+                    <a href="berita.html" onclick="toggleMenu()">BERITA</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==========================================
+       SECTION 1: BANNER UTAMA 
+       ========================================== -->
+    <section class="main-header">
+        <p class="tagline">WAWASAN BANYUWANGI</p>
+        <h1>Optimalkan Bisnis Anda di Banyuwangi dengan Solusi Digital Indibiz</h1>
+        <p class="description">Dapatkan akses internet cepat, monitoring keamanan, dan perangkat digital khusus untuk UMKM dan Pariwisata di Kabupaten Banyuwangi. Temukan paket penawaran terbaru!</p>
+    </section>
+
+    <!-- ==========================================
+       SECTION 2: SOLUSI SPESIFIK BANYUWANGI 
+       ========================================== -->
+    <section class="solutions-section">
+        <h2>Solusi Spesifik Banyuwangi</h2>
+        
+        <div class="solutions-grid">
+            <!-- Gambar Utama (Barista Kiri) -->
+            <div class="main-solution-card">
+                <!-- ⚠️ TANDA IMAGE: GANTI DENGAN GAMBAR BARISTA KAMU -->
+                <img src="assets/images/barista.jpg" alt="Solusi Digital UMKM">
+            </div>
+
+            <!-- Kamera Kanan -->
+            <div class="side-solution-card">
+                <div class="image-wrapper">
+                    <!-- ⚠️ TANDA IMAGE: GANTI DENGAN GAMBAR IP CAMERA KAMU -->
+                <img src="image/CCTV-BERITA.jpeg" alt="Monitoring IP Camera">
+                </div>
+                <span class="category-tag">Keamanan</span>
+                <h3>Monitoring IP Camera Antares Eazy: Keamanan Ruko & Kantor</h3>
+            </div>
+        </div>
+
+        <!-- 3 Baris Kartu Solusi di Bawah -->
+        <div class="sub-solutions-grid">
+            <!-- Kartu 1 -->
+            <div class="sub-card">
+                <!-- ⚠️ TANDA IMAGE: GANTI DENGAN GAMBAR ANALISIS JARINGAN -->
+                <img src="assets/images/network-analysis.jpg" alt="Analisis Jaringan">
+                <h3>Analisis Jaringan & Visitor Tracking untuk Hotel & Cafe</h3>
+                <p>Pahami perilaku pengunjung di area wisata Banyuwangi. Optimalkan promosi berdasarkan data pengunjung.</p>
+            </div>
+            
+            <!-- Kartu 2 -->
+            <div class="sub-card">
+                <!-- ⚠️ TANDA IMAGE: GANTI DENGAN GAMBAR DISKUSI UMKM -->
+                <img src="assets/images/umkm-discussion.jpg" alt="Diskusi UMKM">
+                <h3>Diskusi UMKM Banyuwangi: Kolaborasi di Era Digital</h3>
+                <p>Diskusi dan berbagi pengalaman sesama pelaku usaha di Banyuwangi. Temukan peluang kemitraan lokal.</p>
+            </div>
+
+            <!-- Kartu 3 -->
+            <div class="sub-card">
+                <!-- ⚠️ TANDA IMAGE: GANTI DENGAN GAMBAR RANTAI PASOK -->
+                <img src="assets/images/supply-chain.jpg" alt="Rantai Pasok">
+                <h3>Rantai Pasok & Reservasi Wisata Digital</h3>
+                <p>Permudah pemesanan wisata dan kelola rantai pasok lokal. Solusi digital berintegrasi untuk pariwisata.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       SECTION 3: KARIER & FAQ ACCORDION 
+       ========================================== -->
+    <section class="career-faq-container">
+        <!-- Kotak Banner Magang -->
+        <div class="career-card">
+            <h3>Bangun Karier Digital Bersama Telkom Banyuwangi</h3>
+            <p>Kami talenta muda Banyuwangi yang tertarik dengan dunia teknologi, sales, atau customer service? Bergabunglah dalam program magang atau lowongan karier terbaru di ekosistem Indibiz.</p>
+            <!-- LINK KE INFOMAGANG.HTML -->
+            <a href="infomagang.html" class="btn-red-career">Lihat Lowongan & Program Magang</a>
+        </div>
+
+        <!-- Akordion FAQ (Bisa Klik Buka-Tutup) -->
+        <div class="faq-container">
+            <!-- Item 1 (Aktif/Terbuka secara bawaan) -->
+            <div class="faq-item active">
+                <div class="faq-question">
+                    <span>Apa itu Indibiz Banyuwangi?</span>
+                    <i class="fa-solid fa-chevron-up"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Indibiz adalah ekosistem solusi digital dari Telkom Indonesia yang dirancang khusus untuk membantu pelaku usaha (UMKM hingga Enterprise) melakukan transformasi digital dengan mudah, terjangkau, dan terintegrasi.</p>
+                </div>
+            </div>
+            
+            <!-- Item 2 -->
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Apa itu Indibiz Banyuwangi?</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Indibiz adalah ekosistem solusi digital dari Telkom Indonesia yang dirancang khusus untuk membantu pelaku usaha (UMKM hingga Enterprise) melakukan transformasi digital dengan mudah, terjangkau, dan terintegrasi.</p>
+                </div>
+            </div>
+            
+            <!-- Item 3 -->
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Apa itu Indibiz Banyuwangi?</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Indibiz adalah ekosistem solusi digital dari Telkom Indonesia yang dirancang khusus untuk membantu pelaku usaha (UMKM hingga Enterprise) melakukan transformasi digital dengan mudah, terjangkau, dan terintegrasi.</p>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Apa itu Indibiz Banyuwangi?</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Indibiz adalah ekosistem solusi digital dari Telkom Indonesia yang dirancang khusus untuk membantu pelaku usaha (UMKM hingga Enterprise) melakukan transformasi digital dengan mudah, terjangkau, dan terintegrasi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       SECTION 4: HUBUNGI KAMI VIA WA & INFO KANTOR 
+       ========================================== -->
+    <section class="contact-section">
+        <div class="contact-wrapper">
+            
+            <!-- Form Hubungi Kami Kiri Diganti Jadi Banner WhatsApp -->
+            <div class="contact-form-block whatsapp-banner-card">
+                <h2>Hubungi Kami via WhatsApp</h2>
+                
+                <p class="whatsapp-desc">
+                    Punya pertanyaan seputar produk Indibiz atau program magang? Chat tim kami sekarang untuk respons yang lebih cepat.
+                </p>
+                
+                <p class="caption-text-small">
+                    *Typical modern landing page pattern for high conversion and real-time connection.
+                </p>
+
+                <!-- Lingkaran Logo WhatsApp Interaktif -->
+                <div class="whatsapp-logo-wrapper">
+                    <!-- ⚠️ TANDA IMAGE: GANTI DENGAN FILE LOGO WHATSAPP 3D KAMU JIKA ADA -->
+                    <img src="assets/images/whatsapp-3d.png" alt="WhatsApp Icon" class="whatsapp-icon-3d">
+                </div>
+
+                <p class="caption-text-italic">
+                    *Direct and real-time interaction for faster service.*
+                </p>
+
+                <!-- TOMBOL WA ASLI (Silakan ganti nomornya, awali dengan 62) -->
+                <a href="https://wa.me/6281112345678?text=Halo%20Indibiz%20Banyuwangi,%20saya%20ingin%20bertanya%20seputar%20produk%20dan%20informasi%20magang." 
+                   target="_blank" 
+                   class="btn-whatsapp-start">
+                    Mulai Obrolan
+                </a>
+            </div>
+
+            <!-- Informasi Kantor (Kotak Merah) -->
+            <div class="info-kantor-card">
+                <h3>Informasi Kantor</h3>
+                
+                <div class="info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <p><strong>Kantor Telkom Banyuwangi</strong></p>
+                        <p>Jl. Dr. Sutomo No.63, Kepatihan, Kec. Banyuwangi, Kabupaten Banyuwangi, Jawa Timur 68411</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <p><strong>Kantor Telkom Banyuwangi</strong></p>
+                        <p>Kantor Telkom Banyuwangi</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <div>
+                        <p><strong>WhatsApp Support</strong></p>
+                        <p>+62 811-1234-5678</p>
+                    </div>
+                </div>
+
+                <div class="social-media">
+                    <p>Ikuti Kami</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <!-- MAPS INTERAKTIF (GOOGLE MAPS EMBED IFRAME) -->
+                <div class="maps-link-container">
+                    <div class="maps-placeholder" style="height: 200px;">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3948.9011755055008!2d114.3727534750095!3d-8.212692941819597!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd1452f33604535%3A0x8aadb2f5cc3f33ab!2sTelkom%20Cabang%20Banyuwangi!5e0!3m2!1sid!2sid!4v1783923201922!5m2!1sid!2sid" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0; border-radius: 15px;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       JAVASCRIPT LOGIKA INTERAKTIF FRONTEND 
+       ========================================== -->
+    <script>
+        // --- 1. Logika Toggle Burger Menu Navbar ---
+        function toggleMenu() {
+            const navOverlay = document.getElementById('navOverlay');
+            const menuToggle = document.querySelector('.menu-toggle');
+            
+            navOverlay.classList.toggle('open');
+            menuToggle.classList.toggle('active');
+        }
+
+        // --- 2. Logika Accordion FAQ (Buka Tutup & Rotate Panah) ---
+        const faqQuestions = document.querySelectorAll('.faq-question');
+
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', function() {
+                const currentItem = this.parentElement;
+                const icon = this.querySelector('i');
+                const isActive = currentItem.classList.contains('active');
+                
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    item.classList.remove('active');
+                    const itemIcon = item.querySelector('.faq-question i');
+                    if (itemIcon) {
+                        itemIcon.classList.replace('fa-chevron-up', 'fa-chevron-down');
+                    }
+                });
+                
+                if (!isActive) {
+                    currentItem.classList.add('active');
+                    icon.classList.replace('fa-chevron-down', 'fa-chevron-up');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

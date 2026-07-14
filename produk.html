@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar Telkom Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="image/logotelkom-removebg-preview.png" alt="Telkom Indonesia" class="nav-logo-img">
+            </div>
+            
+            <!-- Tombol Burger -->
+            <button class="menu-toggle" aria-label="Toggle navigation" onclick="toggleMenu()">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <!-- Overlay Menu -->
+            <nav class="nav-overlay" id="navOverlay">
+                <div class="overlay-content">
+                    <a href="index.html" class="active" onclick="toggleMenu()">BERANDA</a>
+                    <a href="produk.html" onclick="toggleMenu()">PRODUK</a>
+                    <a href="informasi-magang.html" onclick="toggleMenu()">INFORMASI MAGANG</a>
+                    <a href="berita.html" onclick="toggleMenu()">BERITA</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Masukkan ini di bawah tag </nav> -->
+    <section class="hero">
+        <div class="hero-container">
+            
+            <!-- KOLOM KIRI: TEKS & TOMBOL -->
+            <div class="hero-content">
+                <h1 class="hero-title">Temukan Solusi Digital Pilihan Untuk Bisnis Anda</h1>
+                <p class="hero-description">
+                    Optimalkan seluruh aspek bisnis anda dengan ragam produk digital pilihan di Marketplace Indibiz yang dirancang untuk efisiensi maksimal.
+                </p>
+                <a href="#" class="hero-btn">Lihat Produk</a>
+            </div>
+
+            <!-- KOLOM KANAN: JALUR DUA KOLOM GAMBAR -->
+            <div class="hero-gallery">
+                <!-- Sub-Kolom 1 (Gambar Kiri Besar atas & bawah) -->
+                <div class="gallery-col">
+                    <img src="image/elrumi.jpeg" alt="Aktivitas Kantor 1" class="img-large">
+                    <img src="image/foto2.jpeg" alt="Rapat Bisnis" class="img-large">
+                </div>
+                
+                <!-- Sub-Kolom 2 (Gambar Kanan atas & bawah) -->
+                <div class="gallery-col col-offset">
+                    <img src="image/foto3.jpeg" alt="Aplikasi Kasir" class="img-small">
+                    <img src="image/foto4.jpeg" alt="Solusi Cloud" class="img-small">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Masukkan ini di bawah tag </section> (Hero) -->
+    <section class="katalog">
+        <div class="katalog-container">
+            
+            <!-- HEADER KATALOG: Judul & Filter Dropdown -->
+            <div class="katalog-header">
+                <h2 class="katalog-title">KATALOG PRODUK</h2>
+                <div class="filter-wrapper">
+                    
+                    <!-- Dropdown Paket -->
+                    <div class="dropdown">
+                        <button class="btn-filter">Paket <span class="arrow">v</span></button>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Paket Indibiz Banyuwangi - HSI BISNIS NON FUP (Tanpa Batas Kuota)</a></li>
+                            <li><a href="#">Paket Indibiz Banyuwangi - HSI BISNIS FUP BASIC</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Dropdown Kecepatan -->
+                    <div class="dropdown">
+                        <button class="btn-filter">Kecepatan <span class="arrow">v</span></button>
+                        <ul class="dropdown-menu dropdown-speed">
+                            <li><a href="#">50 Mbps</a></li>
+                            <li><a href="#">75 Mbps</a></li>
+                            <li><a href="#">100 Mbps</a></li>
+                            <li><a href="#">150 Mbps</a></li>
+                            <li><a href="#">200 Mbps</a></li>
+                            <li><a href="#">300 Mbps</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- SECTION KATALOG PAKET -->
+                <section class="paket-section">
+                    <h2 class="paket-main-title">Paket Indibiz Banyuwangi - HSI BISNIS NON FUP (Tanpa Batas Kuota)</h2>
+                    
+                    <div class="paket-grid">
+                        
+                        <!-- CARD 1: 50 Mbps -->
+                        <div class="paket-card">
+                            <div class="card-header">
+                                <img src="image/Logoindibiz.jpeg" alt="Indibiz Logo" class="card-logo">
+                                <span class="badge-fup">Paket Non Fup</span>
+                            </div>
+                            
+                            <!-- KONTEN DIBAGI 2 KOLOM (KIRI DAN KANAN) -->
+                            <div class="card-main-content">
+                                <!-- Kolom Kiri: Kecepatan & Harga -->
+                                <div class="card-left">
+                                    <div class="speed-box">
+                                        <span class="speed-number">50</span>
+                                        <span class="speed-unit">Mbps</span>
+                                    </div>
+                                    <div class="price-box">Rp355.000/Bulan</div>
+                                </div>
+                                
+                                <!-- Kolom Kanan: Benefit Fitur -->
+                                <div class="card-right">
+                                    <ul class="detail-list">
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">Biaya Pemasangan<br>Rp 150.000</div>
+                                        </li>
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">PPN 11% (Rp 165.500 setelah PPN)</div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="card-footer">
+                                <a href="#" class="btn-langganan">BERLANGGANAN</a>
+                            </div>
+                        </div>
+
+                        <!-- CARD 2: 75 Mbps -->
+                        <div class="paket-card">
+                            <div class="card-header">
+                                <img src="image/Logoindibiz.jpeg" alt="Indibiz Logo" class="card-logo">
+                                <span class="badge-fup">Paket Non Fup</span>
+                            </div>
+                            <div class="card-main-content">
+                                <div class="card-left">
+                                    <div class="speed-box">
+                                        <span class="speed-number">75</span>
+                                        <span class="speed-unit">Mbps</span>
+                                    </div>
+                                    <div class="price-box">Rp415.000/Bulan</div>
+                                </div>
+                                <div class="card-right">
+                                    <ul class="detail-list">
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">Biaya Pemasangan<br>Rp 150.000</div>
+                                        </li>
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">PPN 11% (Rp 165.500 setelah PPN)</div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <a href="#" class="btn-langganan">BERLANGGANAN</a>
+                            </div>
+                        </div>
+
+                        <!-- CARD 3: 100 Mbps -->
+                        <div class="paket-card">
+                            <div class="card-header">
+                                <img src="image/Logoindibiz.jpeg" alt="Indibiz Logo" class="card-logo">
+                                <span class="badge-fup">Paket Non Fup</span>
+                            </div>
+                            <div class="card-main-content">
+                                <div class="card-left">
+                                    <div class="speed-box">
+                                        <span class="speed-number">100</span>
+                                        <span class="speed-unit">Mbps</span>
+                                    </div>
+                                    <div class="price-box">Rp535.000/Bulan</div>
+                                </div>
+                                <div class="card-right">
+                                    <ul class="detail-list">
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">Biaya Pemasangan<br>Rp 150.000</div>
+                                        </li>
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">PPN 11% (Rp 165.500 setelah PPN)</div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <a href="#" class="btn-langganan">BERLANGGANAN</a>
+                            </div>
+                        </div>
+
+                        <!-- CARD 4: 150 Mbps -->
+                        <div class="paket-card">
+                            <div class="card-header">
+                                <img src="image/Logoindibiz.jpeg" alt="Indibiz Logo" class="card-logo">
+                                <span class="badge-fup">Paket Non Fup</span>
+                            </div>
+                            <div class="card-main-content">
+                                <div class="card-left">
+                                    <div class="speed-box">
+                                        <span class="speed-number">150</span>
+                                        <span class="speed-unit">Mbps</span>
+                                    </div>
+                                    <div class="price-box">Rp620.000/Bulan</div>
+                                </div>
+                                <div class="card-right">
+                                    <ul class="detail-list">
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">Biaya Pemasangan<br>Rp 150.000</div>
+                                        </li>
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">PPN 11% (Rp 165.500 setelah PPN)</div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <a href="#" class="btn-langganan">BERLANGGANAN</a>
+                            </div>
+                        </div>
+
+                        <!-- CARD 5: 200 Mbps -->
+                        <div class="paket-card">
+                            <div class="card-header">
+                                <img src="image/Logoindibiz.jpeg" alt="Indibiz Logo" class="card-logo">
+                                <span class="badge-fup">Paket Non Fup</span>
+                            </div>
+                            <div class="card-main-content">
+                                <div class="card-left">
+                                    <div class="speed-box">
+                                        <span class="speed-number">200</span>
+                                        <span class="speed-unit">Mbps</span>
+                                    </div>
+                                    <div class="price-box">Rp790.000/Bulan</div>
+                                </div>
+                                <div class="card-right">
+                                    <ul class="detail-list">
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">Biaya Pemasangan<br>Rp 150.000</div>
+                                        </li>
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">PPN 11% (Rp 165.500 setelah PPN)</div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <a href="#" class="btn-langganan">BERLANGGANAN</a>
+                            </div>
+                        </div>
+
+                        <!-- CARD 6: 300 Mbps -->
+                        <div class="paket-card">
+                            <div class="card-header">
+                                <img src="image/Logoindibiz.jpeg" alt="Indibiz Logo" class="card-logo">
+                                <span class="badge-fup">Paket Non Fup</span>
+                            </div>
+                            <div class="card-main-content">
+                                <div class="card-left">
+                                    <div class="speed-box">
+                                        <span class="speed-number">300</span>
+                                        <span class="speed-unit">Mbps</span>
+                                    </div>
+                                    <div class="price-box">Rp1.130.000/Bulan</div>
+                                </div>
+                                <div class="card-right">
+                                    <ul class="detail-list">
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">Biaya Pemasangan<br>Rp 150.000</div>
+                                        </li>
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">PPN 11% (Rp 165.500 setelah PPN)</div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <a href="#" class="btn-langganan">BERLANGGANAN</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECTION KATALOG PAKET PRODUK KE 2-->
+                    <section class="paket-section">
+                    <h2 class="paket-main-title">Paket Indibiz Banyuwangi - HSI BISNIS FUP BASIC</h2>
+                    
+                    <div class="paket-grid">
+                        
+                        <!-- CARD 1: 50 Mbps -->
+                        <div class="paket-card">
+                            <div class="card-header">
+                                <img src="image/Logoindibiz.jpeg" alt="Indibiz Logo" class="card-logo">
+                                <span class="badge-fup">Paket Basic Fup</span>
+                            </div>
+                            
+                            <!-- KONTEN DIBAGI 2 KOLOM (KIRI DAN KANAN) -->
+                            <div class="card-main-content">
+                                <!-- Kolom Kiri: Kecepatan & Harga -->
+                                <div class="card-left">
+                                    <div class="speed-box">
+                                        <span class="speed-number">50</span>
+                                        <span class="speed-unit">Mbps</span>
+                                    </div>
+                                    <div class="price-box">Rp355.000/Bulan</div>
+                                </div>
+                                
+                                <!-- Kolom Kanan: Benefit Fitur -->
+                                <div class="card-right">
+                                    <ul class="detail-list">
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">Biaya Pemasangan<br>Rp 150.000</div>
+                                        </li>
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">PPN 11% (Rp 165.500 setelah PPN)</div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="card-footer">
+                                <a href="#" class="btn-langganan">BERLANGGANAN</a>
+                            </div>
+                        </div>
+
+                        <!-- CARD 2: 75 Mbps -->
+                        <div class="paket-card">
+                            <div class="card-header">
+                                <img src="image/Logoindibiz.jpeg" alt="Indibiz Logo" class="card-logo">
+                                <span class="badge-fup">Paket Basic Fup</span>
+                            </div>
+                            <div class="card-main-content">
+                                <div class="card-left">
+                                    <div class="speed-box">
+                                        <span class="speed-number">75</span>
+                                        <span class="speed-unit">Mbps</span>
+                                    </div>
+                                    <div class="price-box">Rp415.000/Bulan</div>
+                                </div>
+                                <div class="card-right">
+                                    <ul class="detail-list">
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">Biaya Pemasangan<br>Rp 150.000</div>
+                                        </li>
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">PPN 11% (Rp 165.500 setelah PPN)</div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <a href="#" class="btn-langganan">BERLANGGANAN</a>
+                            </div>
+                        </div>
+
+                        <!-- CARD 3: 100 Mbps -->
+                        <div class="paket-card">
+                            <div class="card-header">
+                                <img src="image/Logoindibiz.jpeg" alt="Indibiz Logo" class="card-logo">
+                                <span class="badge-fup">Paket Basic Fup</span>
+                            </div>
+                            <div class="card-main-content">
+                                <div class="card-left">
+                                    <div class="speed-box">
+                                        <span class="speed-number">100</span>
+                                        <span class="speed-unit">Mbps</span>
+                                    </div>
+                                    <div class="price-box">Rp535.000/Bulan</div>
+                                </div>
+                                <div class="card-right">
+                                    <ul class="detail-list">
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">Biaya Pemasangan<br>Rp 150.000</div>
+                                        </li>
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">PPN 11% (Rp 165.500 setelah PPN)</div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <a href="#" class="btn-langganan">BERLANGGANAN</a>
+                            </div>
+                        </div>
+
+                        <!-- CARD 4: 150 Mbps -->
+                        <div class="paket-card">
+                            <div class="card-header">
+                                <img src="image/Logoindibiz.jpeg" alt="Indibiz Logo" class="card-logo">
+                                <span class="badge-fup">Paket Basic Fup</span>
+                            </div>
+                            <div class="card-main-content">
+                                <div class="card-left">
+                                    <div class="speed-box">
+                                        <span class="speed-number">150</span>
+                                        <span class="speed-unit">Mbps</span>
+                                    </div>
+                                    <div class="price-box">Rp620.000/Bulan</div>
+                                </div>
+                                <div class="card-right">
+                                    <ul class="detail-list">
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">Biaya Pemasangan<br>Rp 150.000</div>
+                                        </li>
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">PPN 11% (Rp 165.500 setelah PPN)</div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <a href="#" class="btn-langganan">BERLANGGANAN</a>
+                            </div>
+                        </div>
+
+                        <!-- CARD 5: 200 Mbps -->
+                        <div class="paket-card">
+                            <div class="card-header">
+                                <img src="image/Logoindibiz.jpeg" alt="Indibiz Logo" class="card-logo">
+                                <span class="badge-fup">Paket Basic Fup</span>
+                            </div>
+                            <div class="card-main-content">
+                                <div class="card-left">
+                                    <div class="speed-box">
+                                        <span class="speed-number">200</span>
+                                        <span class="speed-unit">Mbps</span>
+                                    </div>
+                                    <div class="price-box">Rp790.000/Bulan</div>
+                                </div>
+                                <div class="card-right">
+                                    <ul class="detail-list">
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">Biaya Pemasangan<br>Rp 150.000</div>
+                                        </li>
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">PPN 11% (Rp 165.500 setelah PPN)</div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <a href="#" class="btn-langganan">BERLANGGANAN</a>
+                            </div>
+                        </div>
+
+                        <!-- CARD 6: 300 Mbps -->
+                        <div class="paket-card">
+                            <div class="card-header">
+                                <img src="image/Logoindibiz.jpeg" alt="Indibiz Logo" class="card-logo">
+                                <span class="badge-fup">Paket Basic Fup</span>
+                            </div>
+                            <div class="card-main-content">
+                                <div class="card-left">
+                                    <div class="speed-box">
+                                        <span class="speed-number">300</span>
+                                        <span class="speed-unit">Mbps</span>
+                                    </div>
+                                    <div class="price-box">Rp1.130.000/Bulan</div>
+                                </div>
+                                <div class="card-right">
+                                    <ul class="detail-list">
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">Biaya Pemasangan<br>Rp 150.000</div>
+                                        </li>
+                                        <li>
+                                            <span class="check-icon">✓</span>
+                                            <div class="detail-text">PPN 11% (Rp 165.500 setelah PPN)</div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <a href="#" class="btn-langganan">BERLANGGANAN</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- SECTION KATALOG PAKET PRODUK KE 2-->
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- SECTION AREA LAYANAN -->
+    <section class="layanan-section">
+        <h2 class="section-title">Area Layanan Indibiz Banyuwangi</h2>
+        
+        <div class="layanan-box">
+            <!-- BARIS ATAS: DESKRIPSI & DAFTAR WILAYAH -->
+            <div class="layanan-top">
+                <div class="layanan-desc">
+                    <h3>Indibiz Banyuwangi</h3>
+                    <p>Kami hadir untuk mendukung tranformasi digital bisnis anda di seluruh wilayah Banyuwangi dengan layanan yang andal dan terpercaya</p>
+                </div>
+                
+                <div class="layanan-wilayah">
+                    <div class="wilayah-grid">
+                        <!-- Kolom 1 -->
+                        <div class="wilayah-item"><span class="pin-icon">📍</span> Banyuwangi Kota</div>
+                        <div class="wilayah-item"><span class="pin-icon">📍</span> Genteng</div>
+                        <div class="wilayah-item"><span class="pin-icon">📍</span> Glagah</div>
+                        <!-- Kolom 2 -->
+                        <div class="wilayah-item"><span class="pin-icon">📍</span> Giri</div>
+                        <div class="wilayah-item"><span class="pin-icon">📍</span> Muncar</div>
+                        <div class="wilayah-item"><span class="pin-icon">📍</span> Kalipuro</div>
+                        <!-- Kolom 3 -->
+                        <div class="wilayah-item"><span class="pin-icon">📍</span> Rogojampi</div>
+                        <div class="wilayah-item"><span class="pin-icon">📍</span> Srono</div>
+                        <div class="wilayah-item"><span class="pin-icon">📍</span> Kabat</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BARIS BAWAH: FITUR UGGULAN & CALL TO ACTION -->
+            <div class="layanan-bottom">
+                <!-- Kotak Putih Fitur -->
+                <div class="fitur-card">
+                    <!-- Fitur 1 -->
+                    <div class="fitur-item">
+                        <div class="fitur-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                        </div>
+                        <h4>Jangkauan Luas</h4>
+                        <p>Melayani di seluruh wilayah di Banyuwangi</p>
+                    </div>
+                    <!-- Fitur 2 -->
+                    <div class="fitur-item">
+                        <div class="fitur-icon">
+                            <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 1.34 5 3s1.34 3 8 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+                        </div>
+                        <h4>Tim Profesional</h4>
+                        <p>Didukung oleh tim berpengalaman dan bersertifikasi</p>
+                    </div>
+                    <!-- Fitur 3 -->
+                    <div class="fitur-item">
+                        <div class="fitur-icon">
+                            <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-7 12h-2v-2h2v2zm0-4h-2V6h2v4z"/></svg>
+                        </div>
+                        <h4>Support Cepat</h4>
+                        <p>Layanan responsif siap membantu kapan saja</p>
+                    </div>
+                    <!-- Fitur 4 -->
+                    <div class="fitur-item">
+                        <div class="fitur-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+                        </div>
+                        <h4>Koneksi Andal</h4>
+                        <p>Jaringan stabil untuk mendukung bisnis anda</p>
+                    </div>
+                </div>
+
+                <!-- Sisi Kanan: Bantuan / CTA -->
+                <div class="layanan-cta">
+                    <h4>Butuh Bantuan Pemasangan?</h4>
+                    <p>Tim Indibiz Banyuwangi siap membantu Anda memilih solusi internet dan layanan digital yang sesuai dengan kebutuhan bisnis Anda.</p>
+                    <a href="#" class="btn-hubungi">Hubungi Kami</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+</body>
+</html>
