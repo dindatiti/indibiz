@@ -232,5 +232,14 @@
             autoSlide = setInterval(() => moveSlide(1), 5000);
         });
     </script>
+        <script>
+            // Set active nav link based on current filename
+            document.addEventListener('DOMContentLoaded', function() {
+                const filename = window.location.pathname.split('/').pop() || 'index.html';
+                document.querySelectorAll('.nav-overlay .overlay-content a').forEach(a => {
+                    a.classList.toggle('active', a.getAttribute('href') === filename);
+                });
+            });
+        </script>
 </body>
 </html>

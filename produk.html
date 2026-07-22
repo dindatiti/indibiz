@@ -26,7 +26,7 @@
                 <div class="overlay-content">
                     <a href="index.html" class="active" onclick="toggleMenu()">BERANDA</a>
                     <a href="produk.html" onclick="toggleMenu()">PRODUK</a>
-                    <a href="informasi-magang.html" onclick="toggleMenu()">INFORMASI MAGANG</a>
+                    <a href="infomagang.html" onclick="toggleMenu()">INFORMASI MAGANG</a>
                     <a href="berita.html" onclick="toggleMenu()">BERITA</a>
                 </div>
             </nav>
@@ -598,3 +598,22 @@
     
 </body>
 </html>
+
+<!-- Toggle menu script (sama seperti di berita.html) -->
+<script>
+    function toggleMenu() {
+        const navOverlay = document.getElementById('navOverlay');
+        const menuToggle = document.querySelector('.menu-toggle');
+        navOverlay.classList.toggle('open');
+        menuToggle.classList.toggle('active');
+    }
+</script>
+<script>
+    // Set active nav link based on current filename
+    document.addEventListener('DOMContentLoaded', function() {
+        const filename = window.location.pathname.split('/').pop() || 'index.html';
+        document.querySelectorAll('.nav-overlay .overlay-content a').forEach(a => {
+            a.classList.toggle('active', a.getAttribute('href') === filename);
+        });
+    });
+</script>
