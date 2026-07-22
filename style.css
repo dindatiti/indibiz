@@ -22,6 +22,13 @@ body {
     line-height: 1.6;
     background: linear-gradient(180deg, var(--bg-soft) 0%, #ffffff 100%);
     -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
 
 .no-scroll {
@@ -66,6 +73,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    position: relative;
 }
 
 .logo {
@@ -126,44 +134,53 @@ body {
 }
 
 .nav-overlay {
-    position: fixed;
-    top: 0;
+    position: absolute;
+    top: calc(100% + 10px);
     right: 0;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(135deg, rgba(255,255,255,0.99) 0%, rgba(248,250,252,0.98) 100%);
+    width: min(220px, calc(100vw - 32px));
+    background: #ffffff;
+    border: 1px solid var(--telkom-silver-border);
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(17, 24, 39, 0.12);
+    padding: 12px;
     display: flex;
     justify-content: center;
-    align-items: center;
-    transform: translateX(100%);
-    transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    align-items: stretch;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: all 0.25s ease;
     z-index: 1999;
 }
 
 .nav-overlay.open {
-    transform: translateX(0);
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
 }
 
 .overlay-content {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: 24px;
+    width: 100%;
+    gap: 6px;
 }
 
 .overlay-content a {
     text-decoration: none;
-    color: var(--text-muted);
-    font-size: 1.25rem;
+    color: var(--text-main);
+    font-size: 0.95rem;
     font-weight: 600;
-    letter-spacing: 0.5px;
-    transition: all 0.3s ease;
+    letter-spacing: 0.3px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    transition: all 0.2s ease;
 }
 
 .overlay-content a:hover,
 .overlay-content a.active {
     color: var(--telkom-red);
-    transform: scale(1.05);
+    background-color: #fff2f3;
 }
 
 /* --- Hero Image Slider Styles --- */
@@ -546,14 +563,18 @@ body {
         padding: 40px;
         gap: 32px;
     }
+
     .profile-content h1 {
         font-size: 1.6rem;
     }
+
     .footer-grid {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+
     .footer-logo-area {
         text-align: left;
+        align-items: flex-start;
     }
 }
 
@@ -562,8 +583,20 @@ body {
         padding: 0 16px;
     }
 
+    .navbar {
+        padding: 12px 0;
+    }
+
     .nav-logo-img {
         height: 34px;
+        width: 34px;
+    }
+
+    .nav-overlay {
+        left: 0;
+        right: 0;
+        width: calc(100% - 32px);
+        margin: 0 auto;
     }
 
     .hero-image-section {
@@ -575,6 +608,7 @@ body {
         height: 36px;
         font-size: 1rem;
     }
+
     .prev-btn { left: 10px; }
     .next-btn { right: 10px; }
 
@@ -582,8 +616,9 @@ body {
         flex-direction: column;
         text-align: center;
         padding: 32px 24px;
+        gap: 24px;
     }
-    
+
     .profile-logo {
         width: 120px;
         height: 120px;
@@ -591,6 +626,7 @@ body {
 
     .features-grid {
         grid-template-columns: 1fr;
+        gap: 24px;
     }
 
     .feature-card {
@@ -601,24 +637,34 @@ body {
         font-size: 1.2rem;
     }
 
+    .partner-logos {
+        gap: 14px;
+    }
+
     .partner-logo-box {
-        width: 110px;
+        width: min(110px, 100%);
         height: 70px;
+        flex: 1 1 110px;
     }
 
     .footer-grid {
         grid-template-columns: 1fr;
         gap: 28px;
     }
+
+    .footer {
+        padding: 48px 0 32px;
+    }
 }
 
 @media (max-width: 576px) {
-    .navbar {
-        padding: 12px 0;
+    .container {
+        padding: 0 14px;
     }
 
     .nav-logo-img {
         height: 30px;
+        width: 30px;
     }
 
     .menu-toggle .bar {
@@ -677,16 +723,13 @@ body {
     }
 
     .partner-logos {
-        gap: 14px;
+        gap: 12px;
     }
 
     .partner-logo-box {
-        width: 95px;
+        width: calc(50% - 6px);
         height: 60px;
-    }
-
-    .footer {
-        padding: 48px 0 32px;
+        flex-basis: calc(50% - 6px);
     }
 
     .footer-links h4 {
@@ -695,125 +738,6 @@ body {
 
     .footer-links ul li a {
         font-size: 0.8rem;
-    }
-}
-
-/* Home page responsive overrides */
-.home-page .container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 24px;
-}
-
-.home-page .features-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 32px;
-}
-
-.home-page .feature-card {
-    padding: 40px;
-}
-
-.home-page .profile-card {
-    display: flex;
-    align-items: center;
-    gap: 48px;
-    padding: 48px;
-}
-
-.home-page .partner-logo-box {
-    width: 130px;
-    height: 75px;
-}
-
-.home-page .footer-grid {
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 32px;
-}
-
-@media (max-width: 992px) {
-    .home-page .profile-card {
-        padding: 40px;
-        gap: 32px;
-    }
-
-    .home-page .footer-grid {
-        grid-template-columns: 1fr 1fr;
-    }
-}
-
-@media (max-width: 768px) {
-    .home-page .container {
-        padding: 0 16px;
-    }
-
-    .home-page .nav-logo-img {
-        height: 34px;
-    }
-
-    .home-page .profile-card {
-        flex-direction: column;
-        text-align: center;
-        padding: 32px 24px;
-    }
-
-    .home-page .profile-logo {
-        width: 120px;
-        height: 120px;
-    }
-
-    .home-page .features-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .home-page .feature-card {
-        padding: 28px;
-    }
-
-    .home-page .partner-logos {
-        gap: 14px;
-    }
-
-    .home-page .partner-logo-box {
-        width: 110px;
-        height: 70px;
-    }
-
-    .home-page .footer-grid {
-        grid-template-columns: 1fr;
-        gap: 28px;
-    }
-}
-
-@media (max-width: 576px) {
-    .home-page .nav-logo-img {
-        height: 30px;
-    }
-
-    .home-page .profile-card {
-        padding: 24px 18px;
-        gap: 24px;
-    }
-
-    .home-page .telkom-gradient h1 {
-        font-size: 1.3rem;
-    }
-
-    .home-page .btn-primary {
-        width: 100%;
-        text-align: center;
-        padding: 12px 20px;
-    }
-
-    .home-page .partner-logo-box {
-        width: 95px;
-        height: 60px;
-    }
-
-    .home-page .footer {
-        padding: 48px 0 32px;
     }
 }
 
